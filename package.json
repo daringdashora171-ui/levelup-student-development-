@@ -1,0 +1,16 @@
+{
+  "name": "localbiz-ai",
+  "version": "1.0.0",
+  "description": "LocalBiz AI – AI-powered business growth platform for small businesses",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/smoke-check.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
